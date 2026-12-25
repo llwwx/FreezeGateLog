@@ -1,34 +1,129 @@
-# FreezeGateLog
+<p align="center">
+  <img src="assets/banner.svg" alt="FreezeGateLog · Evaluation  /  Blind review" width="960">
+</p>
 
-![Actual positive/negative fixture demo](assets/demo.png)
+<h1 align="center">FreezeGateLog</h1>
 
-**Check whether a blind evaluation claim survives declared experiment-access history.**
+<p align="center"><strong>Did the model change after the holdout score?</strong></p>
 
-## Why
-A holdout may cease to be blind when labels or scores are examined before freezing the model, or when the model is modified after seeing holdout results. An audit log can expose that sequence.
+<p align="center"><img src="assets/badges.svg" alt="Python 3.10+ · Dependencies 0 · Version 0.2.1 · Ruff 0.17.8 · License 0BSD" width="632"></p>
 
-```sh
-python freezegatelog.py examples/safe.json
-python freezegatelog.py examples/broken.json
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="examples/">Examples</a> · <a href="tests/">Tests</a></p>
+
+[Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
+
+## Why FreezeGateLog?
+
+Revision `m1` is frozen before the team sees the test score. The next change creates `m2` at event 4. Freezing `m2` cannot erase the earlier evidence, so its blind claim at event 6 fails.
+
+- A developer reads holdout labels before freezing the candidate.
+- A score influences a later revision reported as blind.
+- An alias gives the same dataset both development and holdout roles.
+
+![The same holdout identity persists across revisions](assets/concept.svg)
+
+## Quick start
+
+From the repository root, use Python 3.10+ · standard library only.
+
+```bash
+python -m pip install .
+freezegatelog examples/safe.json --summary
+python -m freezegatelog examples/safe.json --json
 ```
-Bundle: splits maps split IDs to dev/holdout; events are an ordered list of change {revision}, freeze {revision}, access {split,kind:features/labels/score}, report {split,revision,blind:true/false}. Change invalidates active freeze. Any holdout labels/score access before freeze taints that split; a later change after access invalidates blind status for that split permanently. Feature-only access recorded but not taken as label leakage. Reports only declared history; does not prove events are complete or detect inaccessible external access. This is workflow discipline, not a training-data leakage oracle.
 
-中文：根据记录的模型冻结、测试标签访问、打分和再次改动的时间顺序，审计“盲测”声明是否还能成立。允许研发诊断，但不能把已经用于调参的同一测试集说成独立盲测。
+To exercise a deliberate failure directly from the checkout, run the next command. Exit `1` is expected. Omit `--summary` for the full JSON report.
 
-## Development
+```bash
+python freezegatelog.py examples/broken.json --summary
+```
 
-Run `python -m unittest discover -s tests -v` from this directory. Install from this checkout with `python -m pip install .` to use `freezegatelog`. Not a published registry package. License: 0BSD.
+![Recorded CLI output and exit codes for FreezeGateLog](assets/demo.svg)
 
-## Release example
+[Passing report](examples/safe-report.json) · [Failing report](examples/broken-report.json) · [Original plot](assets/demo.png). Both controls use synthetic data.
 
-Actual CLI output is saved in `examples/safe-report.json` and `examples/broken-report.json`. The demos deliberately exercise positive and negative cases; these are synthetic fixtures, not performance benchmarks. Both exit codes are tested.
+## Integration
 
-GitHub Actions builds the sdist and wheel on Linux, macOS and Windows (Python 3.11/3.12), installs the wheel and verifies the console entry point outside the source tree. Hosted CI has not run yet. For a local release check, use a fresh virtual environment: install `build`, run `python -m build`, then `python tools/check_release.py --install` and the tests from the repository root.
+Replay events in list order, starting at zero. A change invalidates the active freeze. Label or score access before freezing marks the data identity as exposed. A change after seeing evidence does the same. Only blind reports invoke the blind-evaluation checks.
 
-## v0.2.0 improvements
+```python
+import json
+from pathlib import Path
+from freezegatelog import audit
 
-Each split may now declare {role, data_id}. The same immutable dataset identity carries taint across aliases; a dataset simultaneously declared dev and holdout fails blind reporting. Legacy role strings remain supported. This relies on honest data IDs, not content-based detection. 防止仅改测试集名称就重置盲测状态。
+events = json.loads(Path("examples/broken.json").read_text(encoding="utf-8"))
+report = audit(events)
+assert report["taint"]["test"][0]["event"] == 4
+assert report["reports"][0]["issues"] == ["previous_evidence_exposure"]
+```
 
-### Regenerate the demonstration graphic
+After installing the project in CI, add this step. Replace the control with your own input when auditing a real run.
 
-`python -m pip install matplotlib` then `python assets/render_demo.py`. The included PNG and editable SVG come from the saved local fixture reports, not invented benchmarks.
+```yaml
+- name: Check FreezeGateLog control
+  run: python -m freezegatelog examples/safe.json --summary
+```
+
+## Data contract
+
+| Field | Contract |
+|---|---|
+| `splits` | Map each alias to `dev` or `holdout`, or to an object with `role` and `data_id`. An alias alone becomes its own identity. |
+| `change, freeze` | Change requires a fresh `revision`. Freeze must name the current revision. |
+| `access` | Supply `split` and `kind`. Only `labels` and `score` count as evidence. `features` alone does not. |
+| `report` | At least one report with `split` and Boolean `blind`. Blind claims require a frozen `revision` and declared evaluation. |
+| `reports, taint` | Per-claim issues plus the event and reason for each exposed data ID. |
+
+First `reports` record from the failing report
+
+```json
+{
+  "event": 6,
+  "split": "test",
+  "blind": true,
+  "issues": [
+    "previous_evidence_exposure"
+  ]
+}
+```
+
+## CLI reference
+
+| Argument | Behavior |
+|---|---|
+| `bundle` | UTF-8 JSON file up to 16,000,000 bytes. Rejects duplicate keys and nonfinite numbers. |
+| `--summary` | Print a one-line verdict and counts. |
+| `--json` | Print the full report. This is the default. |
+| `--version` | Show the release version. |
+| `-h, --help` | List options and usage. |
+
+| Exit | Meaning |
+|---|---|
+| `0` | Control passed or the requested help or version was displayed. |
+| `1` | A valid run produced findings. |
+| `2` | Invalid arguments, data or input file. |
+
+## Scope and limits
+
+A clean log relies on accurate event order and honest data IDs. The checker cannot observe unrecorded access, infer data overlap or certify independence.
+
+## Development and verification
+
+Use a fresh environment and a clean `dist/` directory. [CI](.github/workflows/ci.yml) covers Python 3.11 and 3.12 on Linux, Windows and macOS.
+
+```bash
+python -m pip install build "ruff==0.17.8"
+ruff check .
+ruff format --check .
+python -m build
+python tools/check_release.py --install
+python -m unittest discover -s tests -v
+```
+
+The [release check](tools/check_release.py) runs the installed command from a temporary directory. To regenerate the original plot separately, install `matplotlib` and run `python assets/render_demo.py`. This writes `demo.png` and `fixture-chart.svg` under `assets/`.
+
+[Changelog](CHANGELOG.md) · [GitHub Actions](https://github.com/llwwx/FreezeGateLog/actions/workflows/ci.yml)
+
+## License
+
+[0BSD](LICENSE)

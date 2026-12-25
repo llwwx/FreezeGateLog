@@ -1,5 +1,7 @@
-import json, unittest
+import json
+import unittest
 from pathlib import Path
+
 from freezegatelog import audit
 
 
@@ -24,6 +26,4 @@ class V02(unittest.TestCase):
         b = json.loads(Path("examples/safe.json").read_text(encoding="utf-8"))
         b["splits"]["val"] = {"role": "dev", "data_id": "D"}
         b["splits"]["test"] = {"role": "holdout", "data_id": "D"}
-        self.assertIn(
-            "same_data_declared_dev_and_holdout", audit(b)["reports"][-1]["issues"]
-        )
+        self.assertIn("same_data_declared_dev_and_holdout", audit(b)["reports"][-1]["issues"])

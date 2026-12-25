@@ -14,3 +14,10 @@ dependencies = []
 freezegatelog = "freezegatelog:main"
 [tool.setuptools]
 py-modules = ["freezegatelog"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
