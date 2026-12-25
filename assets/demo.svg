@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="504pt" viewBox="0 0 864 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T14:43:13.421493</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504
+L 864 504
+L 864 0
+L 0 0
+z
+" style="fill: #f2f5f4"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 47.52 427.392
+L 540 427.392
+Q 551.232 427.392 551.232 420.84
+L 551.232 138.6
+Q 551.232 132.048 540 132.048
+L 47.52 132.048
+Q 36.288 132.048 36.288 138.6
+L 36.288 420.84
+Q 36.288 427.392 47.52 427.392
+z
+" style="fill: #ffffff; stroke: #d8e3e1; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 572.832 427.392
+L 816.48 427.392
+Q 827.712 427.392 827.712 420.84
+L 827.712 138.6
+Q 827.712 132.048 816.48 132.048
+L 572.832 132.048
+Q 561.6 132.048 561.6 138.6
+L 561.6 420.84
+Q 561.6 427.392 572.832 427.392
+z
+" style="fill: #ffffff; stroke: #d8e3e1; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 71.712 380.016
+L 512.352 380.016
+Q 523.584 380.016 523.584 373.464
+L 523.584 330.624
+Q 523.584 324.072 512.352 324.072
+L 71.712 324.072
+Q 60.48 324.072 60.48 330.624
+L 60.48 373.464
+Q 60.48 380.016 71.712 380.016
+z
+" style="fill: #f9e7e3; stroke: #d8e3e1; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 0 7.056
+L 864 7.056
+L 864 -0
+L 0 -0
+z
+" style="fill: #147d75"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 76.032 246.96
+L 84.672 246.96
+L 84.672 229.32
+L 76.032 229.32
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 88.397684 238.392
+Q 113.183478 238.392 136.515828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 131.315828 235.792
+L 136.515828 238.392
+L 131.315828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 142.56 246.96
+L 151.2 246.96
+L 151.2 229.32
+L 142.56 229.32
+z
+" style="fill: #147d75; stroke: #147d75; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 154.925684 238.392
+Q 179.711478 238.392 203.043828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 197.843828 235.792
+L 203.043828 238.392
+L 197.843828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 209.088 246.96
+L 217.728 246.96
+L 217.728 229.32
+L 209.088 229.32
+z
+" style="fill: #147d75; stroke: #147d75; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 221.453684 238.392
+Q 246.239478 238.392 269.571828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 264.371828 235.792
+L 269.571828 238.392
+L 264.371828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 275.616 246.96
+L 284.256 246.96
+L 284.256 229.32
+L 275.616 229.32
+z
+" style="fill: #147d75; stroke: #147d75; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 287.981684 238.392
+Q 312.767478 238.392 336.099828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 330.899828 235.792
+L 336.099828 238.392
+L 330.899828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_14">
+   <path d="M 342.144 246.96
+L 350.784 246.96
+L 350.784 229.32
+L 342.144 229.32
+z
+" style="fill: #c64c45; stroke: #c64c45; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 354.509684 238.392
+Q 379.295478 238.392 402.627828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 397.427828 235.792
+L 402.627828 238.392
+L 397.427828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_16">
+   <path d="M 408.672 246.96
+L 417.312 246.96
+L 417.312 229.32
+L 408.672 229.32
+z
+" style="fill: #147d75; stroke: #147d75; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_17">
+   <path d="M 421.037684 238.392
+Q 445.823478 238.392 469.155828 238.392
+" style="fill: none; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+   <path d="M 463.955828 235.792
+L 469.155828 238.392
+L 463.955828 240.992
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-width: 1.3; stroke-linecap: round"/>
+  </g>
+  <g id="patch_18">
+   <path d="M 475.2 246.96
+L 483.84 246.96
+L 483.84 229.32
+L 475.2 229.32
+z
+" style="fill: #5f727b; stroke: #5f727b; stroke-linejoin: miter"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #147d75" x="44.064" y="33.189375" transform="rotate(-0 44.064 33.189375)">AI RELIABILITY / FreezeGateLog</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #5f727b" x="820.8" y="32.999375" transform="rotate(-0 820.8 32.999375)">09   •   V0.2.0</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 29px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="43.2" y="77.440906" transform="rotate(-0 43.2 77.440906)">Renaming a holdout does not reset it.</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5f727b" x="43.2" y="106.907188" transform="rotate(-0 43.2 106.907188)">Audit when evidence was exposed relative to model revisions and freeze events.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5f727b" x="43.2" y="463.919375" transform="rotate(-0 43.2 463.919375)">CONTROLLED FIXTURE  /  ACTUAL LOCAL RESULTS</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #5f727b" x="820.8" y="463.919375" transform="rotate(-0 820.8 463.919375)">No model/API benchmark claims</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="64.8" y="163.859188" transform="rotate(-0 64.8 163.859188)">Declared evaluation event sequence</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="80.352" y="219.479375" transform="rotate(-0 80.352 219.479375)">0</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="80.352" y="267.048281" transform="rotate(-0 80.352 267.048281)">change</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="80.352" y="289.259437" transform="rotate(-0 80.352 289.259437)">m1</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="146.88" y="219.479375" transform="rotate(-0 146.88 219.479375)">1</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="146.88" y="267.083438" transform="rotate(-0 146.88 267.083438)">access</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="146.88" y="289.259437" transform="rotate(-0 146.88 289.259437)">labels</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="213.408" y="219.479375" transform="rotate(-0 213.408 219.479375)">2</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="213.408" y="267.083438" transform="rotate(-0 213.408 267.083438)">freeze</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="213.408" y="289.259437" transform="rotate(-0 213.408 289.259437)">m1</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="279.936" y="219.479375" transform="rotate(-0 279.936 219.479375)">3</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="279.936" y="267.083438" transform="rotate(-0 279.936 267.083438)">access</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="279.936" y="289.259437" transform="rotate(-0 279.936 289.259437)">score</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c64c45" x="346.464" y="219.479375" transform="rotate(-0 346.464 219.479375)">4</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c64c45" x="346.464" y="267.048281" transform="rotate(-0 346.464 267.048281)">change</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="346.464" y="289.259437" transform="rotate(-0 346.464 289.259437)">m2</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="412.992" y="219.479375" transform="rotate(-0 412.992 219.479375)">5</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #147d75" x="412.992" y="267.083438" transform="rotate(-0 412.992 267.083438)">freeze</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="412.992" y="289.259437" transform="rotate(-0 412.992 289.259437)">m2</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="479.52" y="219.479375" transform="rotate(-0 479.52 219.479375)">6</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="479.52" y="267.083438" transform="rotate(-0 479.52 267.083438)">report</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #5f727b" x="479.52" y="289.259437" transform="rotate(-0 479.52 289.259437)">m2</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c64c45" x="82.08" y="352.031375" transform="rotate(-0 82.08 352.031375)">TAINT BOUNDARY  /  EVENT 4</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="82.08" y="368.20725" transform="rotate(-0 82.08 368.20725)">Model changed after holdout evidence was seen</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5f727b" x="589.248" y="163.307312" transform="rotate(-0 589.248 163.307312)">BLIND CLAIM</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 31px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c64c45" x="589.248" y="206.122062" transform="rotate(-0 589.248 206.122062)">FAIL</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="589.248" y="235.15125" transform="rotate(-0 589.248 235.15125)">Prior evidence exposure</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #147d75" x="590.976" y="282.479375" transform="rotate(-0 590.976 282.479375)">PASS</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="590.976" y="304.931312" transform="rotate(-0 590.976 304.931312)">Freeze → evaluate control</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c64c45" x="590.976" y="333.887375" transform="rotate(-0 590.976 333.887375)">FAIL</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="590.976" y="356.339313" transform="rotate(-0 590.976 356.339313)">Change after scoring</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #5f727b" x="590.976" y="385.295375" transform="rotate(-0 590.976 385.295375)">INFO</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #152b35" x="590.976" y="407.747312" transform="rotate(-0 590.976 407.747312)">Aliases share immutable data ID</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "pass": false,
+  "reports": [
+    {
+      "event": 6,
+      "split": "test",
+      "blind": true,
+      "issues": [
+        "previous_evidence_exposure"
+      ]
+    }
+  ],
+  "taint": {
+    "test": [
+      {
+        "event": 4,
+        "reason": "changed_after_holdout_evidence"
+      }
+    ]
+  },
+  "split_identities": {
+    "val": "val",
+    "test": "test",
+    "external": "external"
+  }
+}

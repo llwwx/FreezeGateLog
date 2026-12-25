@@ -1,0 +1,17 @@
+{
+  "pass": true,
+  "reports": [
+    {
+      "event": 4,
+      "split": "test",
+      "blind": true,
+      "issues": []
+    }
+  ],
+  "taint": {},
+  "split_identities": {
+    "val": "val",
+    "test": "test",
+    "external": "external"
+  }
+}

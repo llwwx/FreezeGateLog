@@ -1,0 +1,33 @@
+{
+  "splits": {
+    "val": "dev",
+    "test": "holdout",
+    "external": "holdout"
+  },
+  "events": [
+    {
+      "type": "change",
+      "revision": "m1"
+    },
+    {
+      "type": "access",
+      "split": "val",
+      "kind": "labels"
+    },
+    {
+      "type": "freeze",
+      "revision": "m1"
+    },
+    {
+      "type": "access",
+      "split": "test",
+      "kind": "score"
+    },
+    {
+      "type": "report",
+      "split": "test",
+      "revision": "m1",
+      "blind": true
+    }
+  ]
+}
