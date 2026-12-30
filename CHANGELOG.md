@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Trace blind reports to individual score events by index and audit their data identity, freeze and revision. Require explicit links with --require-score-link.
+
+
 ## 0.2.1
 
 - Pin verified GitHub Actions revisions and standard runner labels.

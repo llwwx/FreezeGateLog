@@ -12,6 +12,18 @@
 
 [快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
 
+**一分钟复核盲测** · [示例日志](examples/wrong-score.json) 中，两次打分都发生在冻结后。但测试集报告引用的事件 `2` 给外部数据集打了分，测试集对应的是事件 `3`。
+
+```bash
+python freezegatelog.py examples/wrong-score.json --require-score-link --summary
+```
+
+```text
+REVIEW  reports=1  exposed=0  score_link_issues=1
+```
+
+退出码为 `1`。即使未发现提前接触数据的记录，也可能引用了错误成绩。工具只能核对日志中声明的事件。
+
 ## 为什么使用 FreezeGateLog
 
 团队冻结 `m1` 后查看测试分数，在事件 4 又修改模型得到 `m2`。重新冻结无法清除已看过的证据，因此事件 6 的盲测声明无法通过。
@@ -64,6 +76,12 @@ assert report["reports"][0]["issues"] == ["previous_evidence_exposure"]
   run: python -m freezegatelog examples/safe.json --summary
 ```
 
+### 追溯报告采用的分数
+
+把盲测报告的 `score_event` 设为 `events` 中从零开始的索引。它必须指向此前发生的 `score` 访问，数据身份一致，且报告版本在打分时已冻结。打分事件可自行指定 `revision`，省略时取当前版本。只要提供索引就会核对。使用 `audit(events, require_score_link=True)` 可要求每条盲测声明都绑定分数。
+
+缺少必需的链接或找不到对应打分事件会产生复核项。负数、小数和布尔索引属于输入错误。非盲测报告不检查该链接。
+
 ## 输入与输出
 
 | 字段 | 约束与含义 |
@@ -92,6 +110,7 @@ assert report["reports"][0]["issues"] == ["previous_evidence_exposure"]
 | 参数 | 作用 |
 |---|---|
 | `bundle` | UTF-8 JSON 文件，最多 16,000,000 字节，拒绝重复键和非有限数。 |
+| `--require-score-link` | 要求每条盲测报告关联打分记录，在摘要中统计链接问题。 |
 | `--summary` | 输出一行结论和统计量。 |
 | `--json` | 输出完整报告，默认采用此格式。 |
 | `--version` | 显示版本号。 |

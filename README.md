@@ -12,6 +12,18 @@
 
 [Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
 
+**One-minute blind review** · In the [sample log](examples/wrong-score.json), both score requests follow the freeze. The test report cites event `2`, which scored the external split. The matching test score is at event `3`.
+
+```bash
+python freezegatelog.py examples/wrong-score.json --require-score-link --summary
+```
+
+```text
+REVIEW  reports=1  exposed=0  score_link_issues=1
+```
+
+Exit `1`. A clean exposure count can coexist with an incorrect score link. Only declared events can be checked.
+
 ## Why FreezeGateLog?
 
 Revision `m1` is frozen before the team sees the test score. The next change creates `m2` at event 4. Freezing `m2` cannot erase the earlier evidence, so its blind claim at event 6 fails.
@@ -64,6 +76,12 @@ After installing the project in CI, add this step. Replace the control with your
   run: python -m freezegatelog examples/safe.json --summary
 ```
 
+### Trace the score behind a report
+
+Set a blind report’s `score_event` to a zero-based index in `events`. It must point backward to a `score` access on the same data identity, with the report revision frozen at that moment. A score may declare its own `revision` or inherit the current one. Links are checked whenever supplied. Use `audit(events, require_score_link=True)` to require a link on every blind claim.
+
+Missing links and unavailable events are findings. A negative, fractional or Boolean index is malformed input. The checker ignores links on nonblind reports.
+
 ## Data contract
 
 | Field | Contract |
@@ -92,6 +110,7 @@ First `reports` record from the failing report
 | Argument | Behavior |
 |---|---|
 | `bundle` | UTF-8 JSON file up to 16,000,000 bytes. Rejects duplicate keys and nonfinite numbers. |
+| `--require-score-link` | Require a link for every blind report and count link issues in summaries. |
 | `--summary` | Print a one-line verdict and counts. |
 | `--json` | Print the full report. This is the default. |
 | `--version` | Show the release version. |

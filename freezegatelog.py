@@ -30,7 +30,26 @@ def _read_json(text):
     )
 
 
-def audit(b):
+def _score_issues(report, identity, scores):
+    if "score_event" not in report:
+        return ["score_link_missing"]
+    index = report["score_event"]
+    if type(index) is not int or index < 0:
+        raise ValueError("score_event must be a nonnegative event index")
+    if index not in scores:
+        return ["score_event_unavailable"]
+    actual, revision, frozen = scores[index]
+    issues = []
+    if actual != identity:
+        issues.append("score_data_mismatch")
+    if revision != report["revision"]:
+        issues.append("score_revision_mismatch")
+    if frozen is None or frozen != revision:
+        issues.append("score_not_frozen")
+    return issues
+
+
+def audit(b, *, require_score_link=False):
     if not isinstance(b, dict):
         raise ValueError("JSON object required")
     splits = b["splits"]
@@ -58,11 +77,14 @@ def audit(b):
     accessed = set()
     tainted = {}
     reports = []
+    scores = {}
 
     def taint(split, i, reason):
         tainted.setdefault(split, []).append({"event": i, "reason": reason})
 
     for i, e in enumerate(events):
+        if not isinstance(e, dict) or "type" not in e:
+            raise ValueError(f"event {i} must have a type")
         typ = e["type"]
         if typ == "change":
             new = e["revision"]
@@ -82,6 +104,10 @@ def audit(b):
             kind = e["kind"]
             if s not in splits or kind not in ("features", "labels", "score"):
                 raise ValueError("invalid access")
+            if kind == "score":
+                if "revision" in e and (not isinstance(e["revision"], str) or not e["revision"]):
+                    raise ValueError("score revision must be a nonempty string")
+                scores[i] = (identities[s], e.get("revision", current), frozen)
             if identities[s] in holdouts and kind in ("labels", "score"):
                 identity = identities[s]
                 accessed.add(identity)
@@ -103,7 +129,11 @@ def audit(b):
                     reasons.append("previous_evidence_exposure")
                 if identities[s] not in accessed:
                     reasons.append("no_declared_holdout_evaluation")
-            reports.append({"event": i, "split": s, "blind": e["blind"], "issues": reasons})
+            row = {"event": i, "split": s, "blind": e["blind"], "issues": reasons}
+            if e["blind"] and (require_score_link or "score_event" in e):
+                reasons.extend(_score_issues(e, identities[s], scores))
+                row["score_event"] = e.get("score_event")
+            reports.append(row)
         else:
             raise ValueError("unknown event " + str(typ))
     if not reports:
@@ -130,16 +160,27 @@ def main(argv=None):
     output = p.add_mutually_exclusive_group()
     output.add_argument("--summary", action="store_true", help="Print a one-line verdict")
     output.add_argument("--json", action="store_true", help="Print the full JSON report (default)")
+    p.add_argument(
+        "--require-score-link",
+        action="store_true",
+        help="Require every blind claim to identify an earlier score_event",
+    )
     p.add_argument("bundle", type=Path)
     a = p.parse_args(argv)
     try:
         if a.bundle.stat().st_size > 16_000_000:
             raise ValueError("input exceeds 16 MB")
         b = _read_json(a.bundle.read_text(encoding="utf-8"))
-        r = audit(b)
+        r = audit(b, require_score_link=a.require_score_link)
         if a.summary:
             verdict = "PASS" if r["pass"] else "REVIEW"
-            print(f"{verdict}  reports={len(r['reports'])}  exposed={len(r['taint'])}")
+            suffix = ""
+            if a.require_score_link:
+                issues = sum(
+                    reason.startswith("score_") for row in r["reports"] for reason in row["issues"]
+                )
+                suffix = f"  score_link_issues={issues}"
+            print(f"{verdict}  reports={len(r['reports'])}  exposed={len(r['taint'])}{suffix}")
         else:
             print(json.dumps(r, indent=2, ensure_ascii=True, allow_nan=False))
         return 0 if r["pass"] else 1
