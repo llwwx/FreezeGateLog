@@ -1,18 +1,12 @@
-<p align="center">
-  <img src="assets/banner.zh-CN.svg" alt="FreezeGateLog · 评估  /  盲测审计" width="960">
-</p>
-
 <h1 align="center">FreezeGateLog</h1>
 
-<p align="center"><strong>看过测试分数后，模型又改过吗？</strong></p>
-
-<p align="center"><img src="assets/badges.zh-CN.svg" alt="Python 3.10+ · 运行依赖 0 · 版本 0.2.1 · Ruff 0.17.8 · 许可 0BSD" width="540"></p>
+<p align="center"><strong>把每份盲测报告追溯到对应的冻结版本和评分事件。</strong></p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="examples/">示例</a> · <a href="tests/">测试</a></p>
 
-[快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
+<p align="center"><img src="assets/banner.zh-CN.svg" alt="测试报告引用了外部评估的事件 2，测试分数在事件 3。" width="960"></p>
 
-**一分钟复核盲测** · [示例日志](examples/wrong-score.json) 中，两次打分都发生在冻结后。但测试集报告引用的事件 `2` 给外部数据集打了分，测试集对应的是事件 `3`。
+**一分钟复核盲测报告**  ·  [事件日志](examples/wrong-score.json) 中，模型 `m1` 在两次评分前都已冻结。不过，测试报告引用的是 `external` 的事件 `2`。在仓库根目录用 Python 3.10+ 检查这条引用。
 
 ```bash
 python freezegatelog.py examples/wrong-score.json --require-score-link --summary
@@ -22,7 +16,11 @@ python freezegatelog.py examples/wrong-score.json --require-score-link --summary
 REVIEW  reports=1  exposed=0  score_link_issues=1
 ```
 
-退出码为 `1`。即使未发现提前接触数据的记录，也可能引用了错误成绩。工具只能核对日志中声明的事件。
+退出码 `1` 提示引用有误。对应的测试分数在事件 `3`。要同时查看 `score_link_issues` 和 `exposed`。工具只检查日志中记录的事件。
+
+<p align="center"><img src="assets/badges.zh-CN.svg" alt="Python 3.10+ · 运行依赖 0 · 版本 0.2.1 · Ruff 0.17.8 · 许可 0BSD" width="531"></p>
+
+[快速开始](#快速开始) · [集成方式](#集成方式) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [适用范围与限制](#适用范围与限制) · [开发与验证](#开发与验证)
 
 ## 为什么使用 FreezeGateLog
 
@@ -32,7 +30,7 @@ REVIEW  reports=1  exposed=0  score_link_issues=1
 - 查看分数后继续改模型，新版本仍被标为盲测。
 - 同一份数据使用两个别名，同时充当开发集与留出集。
 
-![版本切换后，留出集身份保持不变](assets/concept.zh-CN.svg)
+![在访问 m1 测试分数后才产生 m2，重新冻结仍有暴露风险。](assets/concept.zh-CN.svg)
 
 ## 快速开始
 
@@ -50,7 +48,7 @@ python -m freezegatelog examples/safe.json --json
 python freezegatelog.py examples/broken.json --summary
 ```
 
-![实测命令行输出与退出码 · FreezeGateLog](assets/demo.zh-CN.svg)
+![后两次运行分别发现历史暴露和分数错引。](assets/demo.zh-CN.svg)
 
 [通过报告](examples/safe-report.json) · [失败报告](examples/broken-report.json) · [原始图表](assets/demo.png)。对照案例使用合成数据。
 

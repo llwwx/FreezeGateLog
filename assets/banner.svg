@@ -1,30 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
-<title id="title">FreezeGateLog · Evaluation  /  Blind review</title>
-<desc id="desc">Did the model change after the holdout score?</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#e894b2" stop-opacity=".11"/><stop offset="1" stop-color="#e894b2" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="280" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="280" rx="18" fill="url(#a)" stroke="none"/>
+<title id="title">Which score did the report cite?</title>
+<desc id="desc">Which score did the report cite?</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<g transform="translate(43 39)">
-<path d="M3 10h15v10H3zM6 10V6a4.5 4.5 0 019 0v4" fill="none" stroke="#e894b2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<text x="79" y="56" text-anchor="start" fill="#e894b2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="680">EVALUATION  /  BLIND REVIEW</text>
-<text x="40" y="126" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="48" font-weight="750">FreezeGateLog</text>
-<text x="42" y="166" text-anchor="start" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="19.4" font-weight="500">Did the model change after the holdout score?</text>
-<rect x="42" y="207" width="121" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="102.5" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">Revision log</text>
-<rect x="173" y="207" width="115" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="230.5" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">Split aliases</text>
-<rect x="298" y="207" width="96" height="32" rx="8" fill="#152843" stroke="#28425e"/>
-<text x="346.0" y="228" text-anchor="middle" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14" font-weight="600">Exposure</text>
-<rect x="553" y="27" width="380" height="226" rx="13" fill="#112239" stroke="#28425e"/>
-<circle cx="581" cy="57" r="5" fill="#e894b2"/>
-<text x="597" y="63" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="17" font-weight="620">Changed after access</text>
-<path d="M578 81h330" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="578" y="145" text-anchor="start" fill="#e894b2" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="51" font-weight="700">4</text>
-<text x="580" y="175" text-anchor="start" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="17" font-weight="500">change event</text>
-<path d="M578 193h330" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="580" y="229" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="500">test</text>
-<text x="908" y="229" text-anchor="end" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="500">m1 → m2</text>
+<rect x="0" y="0" width="960" height="280" rx="0" fill="#edf3ff"/>
+<rect x="0" y="0" width="960" height="87" fill="#1346cb"/>
+<text x="32" y="55" font-size="38" fill="#ffffff" font-weight="520" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start" letter-spacing="-0.8">Which score did the report cite?</text>
+<text x="927" y="53" font-size="16" fill="#ffffff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">wrong-score.json</text>
+<rect x="33" y="104" width="267" height="88" rx="0" fill="#ffffff"/>
+<rect x="33" y="104" width="6" height="88" fill="#ac273a"/>
+<text x="53" y="159" font-size="36" fill="#ac273a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">02</text>
+<text x="126" y="136" font-size="16" fill="#53627e" font-weight="550" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Score</text>
+<text x="126" y="169" font-size="24" fill="#10224a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">external</text>
+<rect x="346" y="104" width="267" height="88" rx="0" fill="#ffffff"/>
+<rect x="346" y="104" width="6" height="88" fill="#116743"/>
+<text x="366" y="159" font-size="36" fill="#116743" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">03</text>
+<text x="439" y="136" font-size="16" fill="#53627e" font-weight="550" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Score</text>
+<text x="439" y="169" font-size="24" fill="#10224a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">test</text>
+<rect x="659" y="104" width="267" height="88" rx="0" fill="#ffffff"/>
+<rect x="659" y="104" width="6" height="88" fill="#1346cb"/>
+<text x="679" y="159" font-size="36" fill="#1346cb" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">04</text>
+<text x="752" y="136" font-size="16" fill="#53627e" font-weight="550" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Report</text>
+<text x="752" y="169" font-size="24" fill="#10224a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">test</text>
+<path d="M798 192 V246 H165 V199" fill="none" stroke="#ac273a" stroke-width="3"/>
+<polygon points="156,205 165,192 174,205" fill="#ac273a"/>
+<rect x="331" y="226" width="301" height="40" fill="#ffe4e7"/>
+<text x="481" y="252" font-size="19" fill="#ac273a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">score_event = 2</text>
 </g>
 </svg>

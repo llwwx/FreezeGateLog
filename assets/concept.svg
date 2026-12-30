@@ -1,39 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
-<title id="title">FreezeGateLog · The same holdout identity persists across revisions</title>
-<desc id="desc">Frozen report / m1  →  test score / event 4  /  m1 / issues = [] / Revised report / m1  →  score  →  m2 / event 6  /  m2 / previous_evidence_exposure</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#e894b2" stop-opacity=".11"/><stop offset="1" stop-color="#e894b2" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="344" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="344" rx="18" fill="url(#a)" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="347" viewBox="0 0 960 347" role="img" aria-labelledby="title desc">
+<title id="title">A new freeze cannot erase past access</title>
+<desc id="desc">A new freeze cannot erase past access</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<text x="34" y="46" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="25" font-weight="700">The same holdout identity persists across revisions</text>
-<rect x="30" y="70" width="439" height="248" rx="13" fill="#0e1d32" stroke="#28425e"/>
-<text x="52" y="106" text-anchor="start" fill="#68e9c0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="18" font-weight="680">Frozen report</text>
-<text x="52" y="143" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16.5" font-weight="500">m1  →  test score</text>
-<text x="52" y="257" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="670">event 4  /  m1</text>
-<text x="52" y="293" text-anchor="start" fill="#68e9c0" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="540">issues = []</text>
-<rect x="53" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="110.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">freeze</text>
-<path d="M173 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="184" y="168" width="115" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="241.5" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">score</text>
-<path d="M304 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="316" y="168" width="115" height="39" rx="7" fill="#68e9c0" stroke="none"/>
-<text x="373.5" y="193" text-anchor="middle" fill="#0b1425" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">report</text>
-<rect x="491" y="70" width="439" height="248" rx="13" fill="#0e1d32" stroke="#28425e"/>
-<text x="513" y="106" text-anchor="start" fill="#ffae86" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="18" font-weight="680">Revised report</text>
-<text x="513" y="143" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16.5" font-weight="500">m1  →  score  →  m2</text>
-<text x="513" y="257" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="670">event 6  /  m2</text>
-<text x="513" y="293" text-anchor="start" fill="#ffae86" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="540">previous_evidence_exposure</text>
-<rect x="514" y="168" width="82" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="555.0" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">freeze</text>
-<path d="M601 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="612" y="168" width="82" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="653.0" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">score</text>
-<path d="M699 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="711" y="168" width="82" height="39" rx="7" fill="#ffae86" stroke="none"/>
-<text x="752.0" y="193" text-anchor="middle" fill="#0b1425" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">change</text>
-<path d="M798 184l4 4-4 4" fill="none" stroke="#7996b7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="810" y="168" width="82" height="39" rx="7" fill="#243954" stroke="none"/>
-<text x="851.0" y="193" text-anchor="middle" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="650">report</text>
+<rect x="0" y="0" width="960" height="347" rx="0" fill="#ffffff"/>
+<text x="32" y="44" font-size="30" fill="#10224a" font-weight="620" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">The test score was already visible</text>
+<text x="924" y="44" font-size="16" fill="#53627e" font-weight="550" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">Event index</text>
+<text x="227" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">0</text>
+<line x1="173" y1="101" x2="173" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="335" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">1</text>
+<line x1="281" y1="101" x2="281" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="443" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">2</text>
+<line x1="389" y1="101" x2="389" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="551" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">3</text>
+<line x1="497" y1="101" x2="497" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="659" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">4</text>
+<line x1="605" y1="101" x2="605" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="767" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">5</text>
+<line x1="713" y1="101" x2="713" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="875" y="85" font-size="16" fill="#53627e" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">6</text>
+<line x1="821" y1="101" x2="821" y2="275" stroke="#d0d8ea" stroke-width="1"/>
+<text x="32" y="136" font-size="16" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">safe.json</text>
+<text x="32" y="166" font-size="19" fill="#1346cb" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">m1</text>
+<rect x="179" y="102" width="96" height="76" rx="0" fill="#eef1f5"/>
+<text x="227" y="131" font-size="16" fill="#53627e" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">change</text>
+<text x="227" y="158" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m1</text>
+<rect x="287" y="102" width="96" height="76" rx="0" fill="#eef1f5"/>
+<text x="335" y="131" font-size="16" fill="#53627e" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">labels</text>
+<text x="335" y="158" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">val</text>
+<rect x="395" y="102" width="96" height="76" rx="0" fill="#edf3ff"/>
+<text x="443" y="131" font-size="16" fill="#1346cb" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">freeze</text>
+<text x="443" y="158" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m1</text>
+<rect x="503" y="102" width="96" height="76" rx="0" fill="#edf3ff"/>
+<text x="551" y="131" font-size="16" fill="#1346cb" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">score</text>
+<text x="551" y="158" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">test</text>
+<rect x="611" y="102" width="96" height="76" rx="0" fill="#eef1f5"/>
+<text x="659" y="131" font-size="16" fill="#53627e" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">report</text>
+<text x="659" y="158" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m1</text>
+<text x="32" y="228" font-size="16" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">broken.json</text>
+<text x="32" y="258" font-size="19" fill="#1346cb" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">m2</text>
+<rect x="179" y="194" width="96" height="76" rx="0" fill="#eef1f5"/>
+<text x="227" y="223" font-size="16" fill="#53627e" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">change</text>
+<text x="227" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m1</text>
+<rect x="287" y="194" width="96" height="76" rx="0" fill="#eef1f5"/>
+<text x="335" y="223" font-size="16" fill="#53627e" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">labels</text>
+<text x="335" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">val</text>
+<rect x="395" y="194" width="96" height="76" rx="0" fill="#edf3ff"/>
+<text x="443" y="223" font-size="16" fill="#1346cb" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">freeze</text>
+<text x="443" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m1</text>
+<rect x="503" y="194" width="96" height="76" rx="0" fill="#edf3ff"/>
+<text x="551" y="223" font-size="16" fill="#1346cb" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">score</text>
+<text x="551" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">test</text>
+<rect x="611" y="194" width="96" height="76" rx="0" fill="#ffe4e7"/>
+<text x="659" y="223" font-size="16" fill="#ac273a" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">change</text>
+<text x="659" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m2</text>
+<rect x="719" y="194" width="96" height="76" rx="0" fill="#ffe4e7"/>
+<text x="767" y="223" font-size="16" fill="#ac273a" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">freeze</text>
+<text x="767" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m2</text>
+<rect x="827" y="194" width="96" height="76" rx="0" fill="#ffe4e7"/>
+<text x="875" y="223" font-size="16" fill="#ac273a" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle">report</text>
+<text x="875" y="250" font-size="17" fill="#10224a" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="middle">m2</text>
+<rect x="0" y="292" width="960" height="55" fill="#10224a"/>
+<text x="33" y="327" font-size="18" fill="#ffffff" font-weight="600" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">previous_evidence_exposure</text>
+<text x="924" y="327" font-size="18" fill="#ffffff" font-weight="550" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="end">Score at 3, change at 4, report at 6</text>
 </g>
 </svg>

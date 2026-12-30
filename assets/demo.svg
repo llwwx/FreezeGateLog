@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="title desc">
-<title id="title">FreezeGateLog · Terminal</title>
-<desc id="desc">freezegatelog examples/safe.json --summary · 0 / freezegatelog examples/broken.json --summary · 1</desc>
-<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#080f1e"/></linearGradient><radialGradient id="a"><stop stop-color="#e894b2" stop-opacity=".11"/><stop offset="1" stop-color="#e894b2" stop-opacity="0"/></radialGradient></defs>
-<rect x="0" y="0" width="960" height="364" rx="18" fill="url(#base)" stroke="none"/>
-<rect x="330" y="0" width="630" height="364" rx="18" fill="url(#a)" stroke="none"/>
+<title id="title">Three audit outcomes</title>
+<desc id="desc">Three audit outcomes</desc>
+<defs>
+</defs>
 <g xml:space="preserve">
-<rect x="19" y="18" width="922" height="328" rx="13" fill="#080f1b" stroke="#28425e"/>
-<circle cx="44" cy="42" r="5" fill="#ee9577"/>
-<circle cx="63" cy="42" r="5" fill="#eabe71"/>
-<circle cx="82" cy="42" r="5" fill="#6dc8b6"/>
-<text x="106" y="48" text-anchor="start" fill="#edf6ff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="620">FreezeGateLog</text>
-<text x="912" y="48" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" font-weight="600">Local example  /  CLI</text>
-<path d="M20 66h920" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="99" text-anchor="start" fill="#e894b2" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700">$</text>
-<text x="67" y="99" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="600">freezegatelog examples/safe.json --summary</text>
-<text x="67" y="135" text-anchor="start" fill="#68e9c0" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="550">PASS  reports=1  exposed=0</text>
-<text x="67" y="169" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="520">exit code 0</text>
-<text x="911" y="169" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="540">Freeze before evaluation</text>
-<path d="M42 194h869" fill="none" stroke="#28425e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="229" text-anchor="start" fill="#e894b2" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="700">$</text>
-<text x="67" y="229" text-anchor="start" fill="#edf6ff" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="18" font-weight="600">freezegatelog examples/broken.json --summary</text>
-<text x="67" y="265" text-anchor="start" fill="#ffae86" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="17" font-weight="550">REVIEW  reports=1  exposed=1</text>
-<text x="67" y="299" text-anchor="start" fill="#adc0d5" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="520">exit code 1</text>
-<text x="911" y="299" text-anchor="end" fill="#adc0d5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', Arial, sans-serif" font-size="16" font-weight="540">Change after scoring</text>
+<rect x="0" y="0" width="960" height="364" rx="0" fill="#f7f9fe"/>
+<rect x="0" y="0" width="7" height="121" fill="#116743"/>
+<rect x="7" y="0" width="953" height="37" fill="#edf3ff"/>
+<text x="33" y="25" font-size="17" fill="#116743" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Freeze before evaluation</text>
+<text x="922" y="25" font-size="16" fill="#116743" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 0</text>
+<text x="34" y="68" font-size="18" fill="#10224a" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ freezegatelog examples/safe.json --summary</text>
+<text x="34" y="100" font-size="20" fill="#116743" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">PASS  reports=1  exposed=0</text>
+<rect x="0" y="121" width="7" height="121" fill="#ac273a"/>
+<rect x="7" y="121" width="953" height="37" fill="#edf3ff"/>
+<text x="33" y="146" font-size="17" fill="#ac273a" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Change after scoring</text>
+<text x="922" y="146" font-size="16" fill="#ac273a" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 1</text>
+<text x="34" y="189" font-size="18" fill="#10224a" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ freezegatelog examples/broken.json --summary</text>
+<text x="34" y="221" font-size="20" fill="#ac273a" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">REVIEW  reports=1  exposed=1</text>
+<rect x="0" y="242" width="7" height="121" fill="#1346cb"/>
+<rect x="7" y="242" width="953" height="37" fill="#edf3ff"/>
+<text x="33" y="267" font-size="17" fill="#1346cb" font-weight="650" font-family="'Segoe UI','Helvetica Neue',Arial,'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="start">Wrong score link</text>
+<text x="922" y="267" font-size="16" fill="#1346cb" font-weight="700" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="end">exit 1</text>
+<text x="34" y="310" font-size="18" fill="#10224a" font-weight="500" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">$ freezegatelog examples/wrong-score.json --require-score-link --summary</text>
+<text x="34" y="342" font-size="20" fill="#1346cb" font-weight="650" font-family="Consolas,'SFMono-Regular','Liberation Mono','Microsoft YaHei','Noto Sans CJK SC',monospace" text-anchor="start">REVIEW  reports=1  exposed=0  score_link_issues=1</text>
 </g>
 </svg>

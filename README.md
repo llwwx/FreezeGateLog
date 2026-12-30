@@ -1,18 +1,12 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="FreezeGateLog · Evaluation  /  Blind review" width="960">
-</p>
-
 <h1 align="center">FreezeGateLog</h1>
 
-<p align="center"><strong>Did the model change after the holdout score?</strong></p>
-
-<p align="center"><img src="assets/badges.svg" alt="Python 3.10+ · Dependencies 0 · Version 0.2.1 · Ruff 0.17.8 · License 0BSD" width="632"></p>
+<p align="center"><strong>Trace each blind evaluation back to a frozen revision and its score.</strong></p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="examples/">Examples</a> · <a href="tests/">Tests</a></p>
 
-[Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
+<p align="center"><img src="assets/banner.svg" alt="The report cites event 2 for external. The test score is event 3." width="960"></p>
 
-**One-minute blind review** · In the [sample log](examples/wrong-score.json), both score requests follow the freeze. The test report cites event `2`, which scored the external split. The matching test score is at event `3`.
+**Inspect one report**  ·  The [event log](examples/wrong-score.json) freezes `m1` before either score. But the test report cites event `2` for `external`. Find the mismatch in a minute with Python 3.10+.
 
 ```bash
 python freezegatelog.py examples/wrong-score.json --require-score-link --summary
@@ -22,7 +16,11 @@ python freezegatelog.py examples/wrong-score.json --require-score-link --summary
 REVIEW  reports=1  exposed=0  score_link_issues=1
 ```
 
-Exit `1`. A clean exposure count can coexist with an incorrect score link. Only declared events can be checked.
+Exit `1` flags the link. The test score is event `3`. Read `score_link_issues` alongside `exposed`. The tool only sees events in your log.
+
+<p align="center"><img src="assets/badges.svg" alt="Python 3.10+ · Dependencies 0 · Version 0.2.1 · Ruff 0.17.8 · License 0BSD" width="635"></p>
+
+[Quick start](#quick-start) · [Integration](#integration) · [Data contract](#data-contract) · [CLI reference](#cli-reference) · [Scope and limits](#scope-and-limits) · [Development and verification](#development-and-verification)
 
 ## Why FreezeGateLog?
 
@@ -32,7 +30,7 @@ Revision `m1` is frozen before the team sees the test score. The next change cre
 - A score influences a later revision reported as blind.
 - An alias gives the same dataset both development and holdout roles.
 
-![The same holdout identity persists across revisions](assets/concept.svg)
+![The m2 revision follows access to the m1 test score.](assets/concept.svg)
 
 ## Quick start
 
@@ -50,7 +48,7 @@ To exercise a deliberate failure directly from the checkout, run the next comman
 python freezegatelog.py examples/broken.json --summary
 ```
 
-![Recorded CLI output and exit codes for FreezeGateLog](assets/demo.svg)
+![The last two examples flag exposure and an incorrect score link separately.](assets/demo.svg)
 
 [Passing report](examples/safe-report.json) · [Failing report](examples/broken-report.json) · [Original plot](assets/demo.png). Both controls use synthetic data.
 
